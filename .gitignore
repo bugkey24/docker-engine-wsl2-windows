@@ -1,0 +1,26 @@
+# Environment and local secret files
+.env
+.env.*
+!.env.example
+*.secret
+*secrets*
+*credentials*
+
+# Private keys and certificates
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.cer
+
+# Local WSL and editor configuration
+.wslconfig
+.vscode/
+.idea/
+
+# PowerShell and operating-system artifacts
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
